@@ -1,3 +1,5 @@
+package components.music;
+
 /**
  * Use case 2: {@code Playlist} used as part of the representation of another
  * component. A {@code StudySession} plays songs in order, can skip, go back

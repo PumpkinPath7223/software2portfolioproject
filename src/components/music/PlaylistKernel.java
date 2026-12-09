@@ -1,3 +1,5 @@
+package components.music;
+
 import components.standard.Standard;
 
 /**

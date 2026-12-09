@@ -1,3 +1,5 @@
+package components.music;
+
 /**
  * Immutable value describing a single song. Because a {@code Song} can never
  * change after construction, a {@code Playlist} can safely hand songs to and
@@ -15,13 +17,11 @@ public record Song(String title, String artist, int seconds) {
     /**
      * Creates a song.
      *
-     * @throws IllegalArgumentException
-     *             if {@code title} or {@code artist} is null, or if
-     *             {@code seconds} is negative
+     * @requires title is not null and artist is not null and seconds >= 0
      */
     public Song {
-        if (title == null || artist == null || seconds < 0) {
-            throw new IllegalArgumentException("Violation of: valid song");
-        }
+        assert title != null : "Violation of: title is not null";
+        assert artist != null : "Violation of: artist is not null";
+        assert seconds >= 0 : "Violation of: seconds >= 0";
     }
 }
