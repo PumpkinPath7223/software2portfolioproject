@@ -36,6 +36,26 @@ the following form: YYYY.0M.0D.
 
 - Designed abstract class for Playlist component
 
+## [2026.12.09]
+
+### Added
+
+- Added Javadoc explaining the `HASH_MULTIPLIER` (31) in `PlaylistSecondary`
+
+### Changed
+
+- Moved all component and test files into the `components.music` package
+  (`src/components/music/`, `test/components/music/`)
+- Reworded the class headers of `StudySession`, `RoadTripMixer` and
+  `PlaylistProofOfConcept` to describe what each class does
+
+### Removed
+
+- Removed null from `@requires` clauses and the unneeded `@convention` on
+  `Playlist1L`
+- Removed `@mathmodel` from `PlaylistKernel`
+- Removed the stray `<p>` tag in `PlaylistSecondary`
+
 ## [2026.07.06]
 
 ### Added
