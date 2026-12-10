@@ -8,10 +8,9 @@ import components.standard.Standard;
  * minimal; it can only insert a song at a position, remove the song at a
  * position, and report the number of songs.
  *
- * @mathmodel type PlaylistKernel is modeled by string of Song
  * @initially <pre>
  * ensures
- *  this = &lt;&gt;
+ *  this = <>
  * </pre>
  */
 public interface PlaylistKernel extends Standard<Playlist> {
@@ -26,8 +25,8 @@ public interface PlaylistKernel extends Standard<Playlist> {
      * @param s
      *            the song to insert
      * @updates this
-     * @requires 0 <= pos <= |this| and s is not null
-     * @ensures this = #this[0, pos) * &lt;s&gt; * #this[pos, |#this|)
+     * @requires 0 <= pos <= |this|
+     * @ensures this = #this[0, pos) * <s> * #this[pos, |#this|)
      */
     void add(int pos, Song s);
 

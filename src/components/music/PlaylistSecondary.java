@@ -7,7 +7,6 @@ import java.util.Random;
  * the {@code Object} methods {@code toString}, {@code equals} and
  * {@code hashCode}.
  *
- * <p>
  * Everything here uses only the kernel methods ({@code add}, {@code remove},
  * {@code length}) and the {@code Standard} methods ({@code newInstance},
  * {@code transferFrom}); there are no fields and no knowledge of the
@@ -17,6 +16,13 @@ import java.util.Random;
  * between 0 and {@code length()}.
  */
 public abstract class PlaylistSecondary implements Playlist {
+
+    /**
+     * Multiplier for {@code hashCode}. It should be a prime number, and Java's
+     * own {@code List.hashCode()} uses 31, so I did too. However, I changed it
+     * to 37.
+     */
+    private static final int HASH_MULTIPLIER = 37;
 
     /*
      * Secondary methods
@@ -54,7 +60,8 @@ public abstract class PlaylistSecondary implements Playlist {
 
     @Override
     public final void moveSong(int from, int to) {
-        assert 0 <= from && from < this.length() : "Violation of: 0 <= from < |this|";
+        assert 0 <= from
+                && from < this.length() : "Violation of: 0 <= from < |this|";
         assert 0 <= to && to < this.length() : "Violation of: 0 <= to < |this|";
 
         // after removing one song, |this| - 1 >= to, so add's precondition holds
@@ -166,7 +173,7 @@ public abstract class PlaylistSecondary implements Playlist {
         Playlist temp = this.newInstance();
         while (this.length() > 0) {
             Song next = this.remove(0);
-            hash = 31 * hash + next.hashCode();
+            hash = HASH_MULTIPLIER * hash + next.hashCode();
             temp.add(temp.length(), next);
         }
         this.transferFrom(temp);

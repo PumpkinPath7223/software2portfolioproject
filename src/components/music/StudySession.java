@@ -1,10 +1,9 @@
 package components.music;
 
 /**
- * Use case 2: {@code Playlist} used as part of the representation of another
- * component. A {@code StudySession} plays songs in order, can skip, go back
- * to replay, and move a favorite to the front. It never touches the playlist's
- * internals, only the {@code Playlist} interface.
+ * A study session built on top of {@code Playlist}. Songs play in order, and
+ * you can skip ahead, go back to replay one, or bump a favorite to the front.
+ * It only uses {@code Playlist}'s public methods, never its internals.
  */
 public final class StudySession {
 
@@ -19,7 +18,6 @@ public final class StudySession {
      *
      * @param s
      *            the song to queue
-     * @requires s is not null
      */
     public void queue(Song s) {
         assert s != null : "Violation of: s is not null";

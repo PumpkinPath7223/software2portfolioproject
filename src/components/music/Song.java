@@ -17,7 +17,7 @@ public record Song(String title, String artist, int seconds) {
     /**
      * Creates a song.
      *
-     * @requires title is not null and artist is not null and seconds >= 0
+     * @requires seconds >= 0
      */
     public Song {
         assert title != null : "Violation of: title is not null";

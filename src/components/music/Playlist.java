@@ -17,7 +17,6 @@ public interface Playlist extends PlaylistKernel {
      *            the song to look for
      * @return true iff {@code s} is in {@code this}
      * @restores this
-     * @requires s is not null
      * @ensures contains = (there exists i: 0 <= i < |this| such that
      *          this[i] = s)
      */
@@ -61,7 +60,6 @@ public interface Playlist extends PlaylistKernel {
      * @param rnd
      *            the source of randomness
      * @updates this
-     * @requires rnd is not null
      * @ensures this is a permutation of #this
      */
     void shuffle(Random rnd);

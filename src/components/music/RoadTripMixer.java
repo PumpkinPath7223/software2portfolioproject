@@ -3,10 +3,9 @@ package components.music;
 import java.util.Random;
 
 /**
- * Use case 1: a client that works directly with {@code Playlist} in
- * {@code main}. Three friends each contribute songs for a road trip; the
- * program merges the lists, removes repeats, shuffles, and trims the result so
- * it fits the length of the drive.
+ * A road trip mixer that uses {@code Playlist} straight from {@code main}.
+ * Three friends each contribute songs; the program merges the lists, removes
+ * repeats, shuffles, and trims the result so it fits the length of the drive.
  */
 public final class RoadTripMixer {
 

@@ -7,10 +7,6 @@ import java.util.List;
  * {@code Playlist} kernel implementation: a thin layer over
  * {@link java.util.ArrayList}.
  *
- * @convention <pre>
- * $this.songs is not null and
- * no element of $this.songs is null
- * </pre>
  * @correspondence <pre>
  * this = $this.songs, in order (index 0 is the first song to play)
  * </pre>
