@@ -314,7 +314,7 @@ One gap was understanding how to structure an entire component from scratch, esp
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-Not a huge shift, honestly. I already assumed real software was messier than homework. What did change is how much I liked the design part: picking a representation and writing the convention and correspondence felt like actual engineering. I still enjoy this. There was a solid hour fighting the Java 21 vs. 17 class file error where I wanted to give up, but once that was fixed the rest felt fine.
+Not a huge shift, to be honest. I already assumed real software was going to be messier than homework. What did change is how much I liked the design part. Picking a representation and writing the convention and correspondence felt like actual engineering. There was a solid hour fighting the Java 21 vs. 17 class file error where I wanted to give up, but once that was fixed the rest felt fine.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.

@@ -13,11 +13,11 @@ In this assignment, you are tasked with creating a software component from
 scratch using OSU's discipline as follows:
 
 - Create the kernel and enhanced interfaces as described in the
-   [component interfaces docs](03-component-interfaces\03-component-interfaces.md)
+  [component interfaces docs](03-component-interfaces\03-component-interfaces.md)
 - Create the secondary abstract class as described in the
-   [component abstract class docs](04-component-abstract-class\04-component-abstract-class.md)
+  [component abstract class docs](04-component-abstract-class\04-component-abstract-class.md)
 - Create one kernel implementation as described in the
-   [component kernel implementation docs](05-component-kernel-implementation\05-component-kernel-implementation.md)
+  [component kernel implementation docs](05-component-kernel-implementation\05-component-kernel-implementation.md)
 
 In addition, you must complete the following tasks:
 
@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I have a better understanding of software development because I had to design an entire component rather than just complete individual methods. Building my Music Playlist component helped me understand how interfaces, abstract classes, and implementations work together. It also showed me how much planning goes into software before actually writing code.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+One gap was understanding how to structure an entire component from scratch, especially deciding which methods belonged in the kernel versus the enhanced interface. I also ran into issues with Java version compatibility and setting up my development environment. I addressed these problems by reviewing course materials, researching errors, and debugging until everything worked.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+Not a huge shift, to be honest. I already assumed real software was going to be messier than homework. What did change is how much I liked the design part. Picking a representation and writing the convention and correspondence felt like actual engineering. There was a solid hour fighting the Java 21 vs. 17 class file error where I wanted to give up, but once that was fixed the rest felt fine.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,29 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I improved my ability to design software independently, especially using interfaces, inheritance, and abstraction. I also gained experience documenting design decisions, working with Git and GitHub, and troubleshooting Java errors. Beyond technical skills, I improved my problem-solving skills and learned how to approach a larger project without being given step-by-step instructions.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Designed and implemented a Java Music Playlist software component from scratch using object-oriented programming principles.
+
+- Developed kernel and enhanced interfaces, an abstract class, and a concrete implementation following design-by-contract principles.
+
+- Applied software testing, debugging, documentation, and Git version control throughout the development process.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+This project reinforced my interest in software development, especially the design and problem-solving aspects. Although my main interests are in machine learning, robotics, and embedded systems, I recognize that strong software engineering skills are important in all three fields. The project made me more interested in building larger software systems.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I plan to continue developing my programming skills by working on personal projects, contributing to research, and pursuing software engineering internships. I also want to apply what I learned about component design to projects involving machine learning and robotics. Professors like Dr. Grifski, research advisors, and experienced software engineers would be valuable mentors who could provide feedback and career guidance.
 
 ## Assignment Advice
 
