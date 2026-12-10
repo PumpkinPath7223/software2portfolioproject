@@ -10,6 +10,52 @@ the following form: YYYY.0M.0D.
 
 - Fixed an issue where the course URLs dropped the `web-sw1` paths
 
+## [2026.11.12]
+
+### Added
+
+- Designed test suite for Playlist component
+- Designed two different use cases for Playlist component
+
+## [2026.11.11]
+
+### Added
+
+- Designed abstract class for Playlist component
+- Designed kernel implementation for Playlist component (Playlist1L)
+
+## [2026.11.10]
+
+### Added
+
+- Designed a Playlist component (position-based sequence of songs)
+- Designed a PlaybackQueue component (history and up-next song queue)
+- Designed a SongLibrary component (title-keyed collection of songs)
+- Designed a proof of concept for Playlist component
+- Designed kernel and enhanced interfaces for Playlist component
+
+- Designed abstract class for Playlist component
+
+## [2026.12.09]
+
+### Added
+
+- Added Javadoc explaining the `HASH_MULTIPLIER` (31) in `PlaylistSecondary`
+
+### Changed
+
+- Moved all component and test files into the `components.music` package
+  (`src/components/music/`, `test/components/music/`)
+- Reworded the class headers of `StudySession`, `RoadTripMixer` and
+  `PlaylistProofOfConcept` to describe what each class does
+
+### Removed
+
+- Removed null from `@requires` clauses and the unneeded `@convention` on
+  `Playlist1L`
+- Removed `@mathmodel` from `PlaylistKernel`
+- Removed the stray `<p>` tag in `PlaylistSecondary`
+
 ## [2026.07.06]
 
 ### Added
